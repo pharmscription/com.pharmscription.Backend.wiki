@@ -21,7 +21,7 @@ Enthält die Codeänderungen zu einem spezifischen Feature welches implementiert
 
 * Branch from:	develop
 * merge into:	develop
-* naming:	feature-&lt;*UC-Nummer*&gt;
+* naming:	feature/&lt;*UC-Nummer*&gt;
 
 
 ## fix
@@ -29,7 +29,7 @@ Wird verwendet um kleine ungeplante Anpassungen vorzunehmen welche Fehler in der
 
 * Branch from:	master
 * merge into:	develop und master
-* naming:	fix-&lt;*Issue-nummer*&gt;
+* naming:	fix/&lt;*Issue-nummer*&gt;
 
 # Workflow 
 
